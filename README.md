@@ -44,9 +44,9 @@ grep -n 'data-todo' index.html
 - [x] 이름 로마자 표기 (Sanghyeok Park), 직함 (Undergraduate Student), 연구실 (CLink Lab)
 - [x] 소속 (Pusan National University · School of Computer Science and Engineering · Artificial Intelligence Major)
 - [x] 입학 연도 (2023)
-- [ ] About 두 문단
+- [x] About 두 문단
 - [ ] 학력 상세 (GPA, 복수전공 등 — 선택)
-- [ ] 연구 관심 주제 3개
+- [x] 연구 관심 주제 3개
 - [ ] 논문 목록 — International / Preprints / Domestic(KCI) 세 그룹
 - [x] CLink Lab 합류 시점 (2025.11)
 - [ ] 경력 내용 (bullets 채우기)
